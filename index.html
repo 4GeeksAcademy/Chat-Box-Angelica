@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Box Angelica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="scene">
+    <section class="panel" aria-label="Chat box">
+      <header class="panel__header">
+        <div class="avatar" aria-hidden="true">A</div>
+        <div class="header__main">
+          <h1>Angelica Chat Box</h1>
+          <p>Asistente local en tiempo real</p>
+        </div>
+        <div class="header__side">
+          <p id="chatStatus" class="status status--online" aria-live="polite">Activo</p>
+          <button id="creditsButton" type="button" class="credits" aria-label="Creditos disponibles">1000 creditos</button>
+        </div>
+      </header>
+
+      <div id="chatMessages" class="messages" role="log" aria-live="polite" aria-label="Mensajes del chat">
+        <article class="message message--bot">
+          <p>Hola. Soy Angelica. Escribe algo y te respondo.</p>
+          <time>Ahora</time>
+        </article>
+      </div>
+
+      <form id="chatForm" class="composer" autocomplete="off">
+        <label for="chatInput" class="sr-only">Escribe tu mensaje</label>
+        <input id="chatInput" name="message" type="text" maxlength="300" placeholder="Escribe tu mensaje..." required>
+        <button type="submit">Enviar</button>
+      </form>
+
+      <section class="quick-guide" aria-label="Guia rapida de preguntas frecuentes">
+        <p>Guia rapida:</p>
+        <div class="quick-guide__items">
+          <button type="button" class="quick-item" data-question="saludo">Saludo</button>
+          <button type="button" class="quick-item" data-question="hora">Hora</button>
+          <button type="button" class="quick-item" data-question="fecha">Fecha</button>
+          <button type="button" class="quick-item" data-question="clima">Clima</button>
+          <button type="button" class="quick-item" data-question="suma 25 + 17">Suma</button>
+          <button type="button" class="quick-item" data-question="resta 90 - 34">Resta</button>
+          <button type="button" class="quick-item" data-question="precio del dolar">Precio del dolar</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
